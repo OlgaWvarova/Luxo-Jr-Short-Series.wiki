@@ -8,4 +8,4 @@ Welcome to the Luxo Jr. Short Series Wiki! Here, you will be able to learn about
 
 Click here to [Download](https://archive.org/download/luxo-jr.-short-series-v1.2-beta-2023/LuxoJrShortSeries_v1.2_Beta_Installer.exe)!
 Must an huge slow, to download a Web Installer!
-([USA/Canada](https://github.com/OlgaWvarova/Luxo-Jr-Short-Series/raw/main/LuxoJrShortSeries_WebInstaller.exe), [European Union/Ukraine](https://github.com/OlgaWvarova/Luxo-Jr-Short-Series/raw/main/luxojrshortseries_install_online.exe)
+([USA/Canada](https://github.com/OlgaWvarova/Luxo-Jr-Short-Series/raw/main/LuxoJrShortSeries_WebInstaller.exe), [European Union/Ukraine](https://github.com/OlgaWvarova/Luxo-Jr-Short-Series/raw/main/luxojrshortseries_install_online.exe))
